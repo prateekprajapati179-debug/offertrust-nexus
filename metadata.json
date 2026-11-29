@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix OFFERTRUST NEXUS",
+  "description": "Every Offer Has a Proof. Every Proof Has a History. Cryptographic employment offer verification, tamper-evident proof history, and candidate-controlled salary privacy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
